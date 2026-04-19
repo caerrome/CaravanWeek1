@@ -1,0 +1,215 @@
+{
+  "transform.py": {
+    "filename": "transform.py",
+    "path": "transform.py",
+    "version": "1.2",
+    "contextFile": "ce3711e7-context.json",
+    "chunks": {
+      "f0cee5": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776116337,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "8934edbb"
+        },
+        "hash": "bd4f0d26",
+        "messageId": "system_de144d10-3780-11f1-8ab5-37a18efff6fb",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "f0cee5",
+        "hash": "af99e866",
+        "encoded": "import%20sqlite3",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "f0cee5",
+        "hash": "af9315a9",
+        "encoded": "import%20os",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "f0cee5",
+        "hash": "1dee464b",
+        "encoded": "import%20logging",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "f0cee5",
+        "hash": "66842718",
+        "encoded": "def%20load_to_sqlite(rows,%20db_path,%20table_name=%22ingested_data%22):",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "f0cee5",
+        "hash": "4097e7e2",
+        "encoded": "%22%22%22Loads%20data%20into%20a%20SQLite%20table.%22%22%22",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "f0cee5",
+        "hash": "da9990de",
+        "encoded": "if%20not%20rows:",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "f0cee5",
+        "hash": "a82a1e9b",
+        "encoded": "logging.warning(%22No%20data%20to%20load.%22)",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "f0cee5",
+        "hash": "b5719421",
+        "encoded": "return",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "f0cee5",
+        "hash": "c16a72f0",
+        "encoded": "conn%20=%20sqlite3.connect(db_path)",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "f0cee5",
+        "hash": "7ebc67c5",
+        "encoded": "columns%20=%20rows%5B0%5D.keys()",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "f0cee5",
+        "hash": "d4f0b46b",
+        "encoded": "placeholders%20=%20%22,%20%22.join(%5B%22?%22%5D%20*%20len(columns))",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "f0cee5",
+        "hash": "92850c5d",
+        "encoded": "col_defs%20=%20%22,%20%22.join(%5Bf%22%7Bcol%7D%20TEXT%22%20for%20col%20in%20columns%5D)",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "f0cee5",
+        "hash": "065cb743",
+        "encoded": "conn.execute(f%22CREATE%20TABLE%20IF%20NOT%20EXISTS%20%7Btable_name%7D%20(%7Bcol_defs%7D)%22)",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "f0cee5",
+        "hash": "81fe31e7",
+        "encoded": "conn.executemany(",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "f0cee5",
+        "hash": "cf4d6f76",
+        "encoded": "f%22INSERT%20INTO%20%7Btable_name%7D%20(%7B',%20'.join(columns)%7D)%20VALUES%20(%7Bplaceholders%7D)%22,",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "f0cee5",
+        "hash": "03783ae2",
+        "encoded": "%5Btuple(row%5Bcol%5D%20for%20col%20in%20columns)%20for%20row%20in%20rows%5D",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "f0cee5",
+        "hash": "8affb987",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "f0cee5",
+        "hash": "41b79375",
+        "encoded": "conn.commit()",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "f0cee5",
+        "hash": "cb59dbd3",
+        "encoded": "conn.close()",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "f0cee5",
+        "hash": "b34b67f6",
+        "encoded": "logging.info(f%22Loaded%20%7Blen(rows)%7D%20rows%20into%20%7Bdb_path%7D:%7Btable_name%7D%22)",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "f0cee5",
+        "hash": "211116c5",
+        "encoded": "if%20__name__%20==%20%22__main__%22:",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "f0cee5",
+        "hash": "cf384cbd",
+        "encoded": "import%20json",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "f0cee5",
+        "hash": "0e5df3ae",
+        "encoded": "import%20sys",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "f0cee5",
+        "hash": "f1f2b0c2",
+        "encoded": "logging.basicConfig(level=logging.INFO)",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "f0cee5",
+        "hash": "98b5f306",
+        "encoded": "db_path%20=%20os.environ.get(%22INGEST_DB_PATH%22,%20%22ingest.db%22)",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "f0cee5",
+        "hash": "d9a3e894",
+        "encoded": "if%20len(sys.argv)%20%3C%202:",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "f0cee5",
+        "hash": "8b26874e",
+        "encoded": "logging.error(%22Usage:%20python%20load.py%20%3Cinput_json%3E%22)",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "f0cee5",
+        "hash": "45ab6b06",
+        "encoded": "exit(1)",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "f0cee5",
+        "hash": "6b76f8b5",
+        "encoded": "with%20open(sys.argv%5B1%5D,%20%22r%22,%20encoding=%22utf-8%22)%20as%20f:",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "f0cee5",
+        "hash": "410f1533",
+        "encoded": "rows%20=%20json.load(f)",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "f0cee5",
+        "hash": "a47560ac",
+        "encoded": "load_to_sqlite(rows,%20db_path)",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "filename": "transform.py",
+  "path": "transform.py",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "8934edbb": {
+      "value": "Hi, help me to generate a project for data ingestion pipelines using only scripts"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

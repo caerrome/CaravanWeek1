@@ -1,0 +1,575 @@
+{
+  "pipeline.py": {
+    "filename": "pipeline.py",
+    "path": "pipeline.py",
+    "version": "1.2",
+    "contextFile": "c787866d-context.json",
+    "chunks": {
+      "0239e0": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776116337,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "8934edbb"
+        },
+        "hash": "4cf8dfca",
+        "messageId": "system_de144d10-3780-11f1-8ab5-37a18efff6fb",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "a24914": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776616287,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "7dc83e1d"
+        },
+        "hash": "418fa86b",
+        "messageId": "system_0c026140-3c0d-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "04656f": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776616786,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "bac27951"
+        },
+        "hash": "365e9536",
+        "messageId": "system_4ea215d0-3c0e-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "8741f5": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776618272,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "d4bce94e"
+        },
+        "hash": "175bb185",
+        "messageId": "system_bd74e020-3c11-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "c3ba51": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776618272,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "bac27951"
+        },
+        "hash": "5c4e90d2",
+        "messageId": "system_4ea215d0-3c0e-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": false
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "04656f",
+        "hash": "d55481c4",
+        "encoded": "import%20os",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "1": {
+        "chunkId": "04656f",
+        "hash": "93ebed14",
+        "encoded": "import%20logging",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "2": {
+        "chunkId": "04656f",
+        "hash": "7cb8641a",
+        "encoded": "import%20sys",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "3": {
+        "chunkId": "04656f",
+        "hash": "ba0ace74",
+        "encoded": "from%20extract%20import%20extract_csv,%20TableFormatError",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "4": {
+        "chunkId": "04656f",
+        "hash": "3d418df8",
+        "encoded": "from%20transform%20import%20clean_data",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "5": {
+        "chunkId": "04656f",
+        "hash": "01452bdb",
+        "encoded": "from%20load%20import%20load_to_postgres,%20SimulatedConnectionError",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "8": {
+        "chunkId": "04656f",
+        "hash": "60467e54",
+        "encoded": "def%20setup_logging():",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "9": {
+        "chunkId": "04656f",
+        "hash": "989797e3",
+        "encoded": "logging.basicConfig(",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "10": {
+        "chunkId": "04656f",
+        "hash": "232d55f2",
+        "encoded": "level=logging.INFO,",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "11": {
+        "chunkId": "04656f",
+        "hash": "b1a627da",
+        "encoded": "format=%22%25(asctime)s%20%25(levelname)s%20%25(message)s%22,",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "12": {
+        "chunkId": "04656f",
+        "hash": "68812de3",
+        "encoded": "handlers=%5B",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "13": {
+        "chunkId": "04656f",
+        "hash": "c532fb6e",
+        "encoded": "logging.FileHandler(%22pipeline.log%22,%20mode=%22a%22,%20encoding=%22utf-8%22),",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "14": {
+        "chunkId": "04656f",
+        "hash": "88a25c3c",
+        "encoded": "logging.StreamHandler(sys.stdout)",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "15": {
+        "chunkId": "04656f",
+        "hash": "f4330357",
+        "encoded": "%5D",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "16": {
+        "chunkId": "04656f",
+        "hash": "ef2d8a73",
+        "encoded": ")",
+        "prevChunkIds": [
+          "04656f"
+        ]
+      },
+      "18": {
+        "chunkId": "8741f5",
+        "hash": "2ad57634",
+        "encoded": "def%20get_table_name_from_path(input_path):",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "19": {
+        "chunkId": "8741f5",
+        "hash": "7e7bb1af",
+        "encoded": "%22%22%22Returns%20the%20filename%20(without%20extension)%20as%20the%20table%20name.%22%22%22",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "20": {
+        "chunkId": "8741f5",
+        "hash": "49621c19",
+        "encoded": "return%20os.path.splitext(os.path.basename(input_path))%5B0%5D",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "23": {
+        "chunkId": "8741f5",
+        "hash": "76b99b6f",
+        "encoded": "def%20main():",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "24": {
+        "chunkId": "8741f5",
+        "hash": "8909e877",
+        "encoded": "setup_logging()",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "8741f5",
+        "hash": "0c02df79",
+        "encoded": "input_dir%20=%20os.path.join(os.getcwd(),%20%22input%22)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "26": {
+        "chunkId": "8741f5",
+        "hash": "00962858",
+        "encoded": "if%20not%20os.path.isdir(input_dir):",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "27": {
+        "chunkId": "8741f5",
+        "hash": "1969a205",
+        "encoded": "logging.error(%22Input%20directory%20does%20not%20exist:%20%25s%22,%20input_dir)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "28": {
+        "chunkId": "8741f5",
+        "hash": "31f180a2",
+        "encoded": "sys.exit(1)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "30": {
+        "chunkId": "8741f5",
+        "hash": "7d027565",
+        "encoded": "csv_files%20=%20%5Bos.path.join(input_dir,%20f)%20for%20f%20in%20os.listdir(input_dir)%20if%20f.lower().endswith(%22.csv%22)%5D",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "31": {
+        "chunkId": "8741f5",
+        "hash": "318ee9cc",
+        "encoded": "if%20not%20csv_files:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "32": {
+        "chunkId": "8741f5",
+        "hash": "234c1ef2",
+        "encoded": "logging.error(%22No%20CSV%20files%20found%20in%20input%20directory:%20%25s%22,%20input_dir)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "33": {
+        "chunkId": "8741f5",
+        "hash": "1d271e0b",
+        "encoded": "sys.exit(1)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "35": {
+        "chunkId": "8741f5",
+        "hash": "d076b8ce",
+        "encoded": "db_name%20=%20os.environ.get(%22PG_DB_NAME%22,%20%22postgres%22)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "36": {
+        "chunkId": "8741f5",
+        "hash": "607591f8",
+        "encoded": "db_user%20=%20os.environ.get(%22PG_USER%22,%20%22postgres%22)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "37": {
+        "chunkId": "8741f5",
+        "hash": "37075809",
+        "encoded": "db_password%20=%20os.environ.get(%22PG_PASSWORD%22,%20%22sapient%22)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "38": {
+        "chunkId": "8741f5",
+        "hash": "8fc1f23a",
+        "encoded": "db_host%20=%20os.environ.get(%22PG_HOST%22,%20%22localhost%22)",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "8741f5",
+        "hash": "d04c3659",
+        "encoded": "db_port%20=%20int(os.environ.get(%22PG_PORT%22,%20%225432%22))",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "41": {
+        "chunkId": "8741f5",
+        "hash": "73df2946",
+        "encoded": "for%20input_path%20in%20csv_files:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "42": {
+        "chunkId": "8741f5",
+        "hash": "6bff0e9d",
+        "encoded": "table_name%20=%20get_table_name_from_path(input_path)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "43": {
+        "chunkId": "8741f5",
+        "hash": "1f938193",
+        "encoded": "try:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "44": {
+        "chunkId": "8741f5",
+        "hash": "27a9002d",
+        "encoded": "#%20Extract",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "45": {
+        "chunkId": "8741f5",
+        "hash": "24db164c",
+        "encoded": "data%20=%20extract_csv(input_path)",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "8741f5",
+        "hash": "ca948346",
+        "encoded": "#%20Transform",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "47": {
+        "chunkId": "8741f5",
+        "hash": "83943b3c",
+        "encoded": "cleaned%20=%20clean_data(data)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "48": {
+        "chunkId": "8741f5",
+        "hash": "822ec1bf",
+        "encoded": "#%20Load%20to%20PostgreSQL,%20with%20simulated%20connection%20error",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "49": {
+        "chunkId": "8741f5",
+        "hash": "2a1fa7e2",
+        "encoded": "load_to_postgres(",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "50": {
+        "chunkId": "8741f5",
+        "hash": "ae708860",
+        "encoded": "cleaned,",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "8741f5",
+        "hash": "e5bed44d",
+        "encoded": "db_name=db_name,",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "52": {
+        "chunkId": "8741f5",
+        "hash": "e6e52872",
+        "encoded": "user=db_user,",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "53": {
+        "chunkId": "8741f5",
+        "hash": "44416622",
+        "encoded": "password=db_password,",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "54": {
+        "chunkId": "8741f5",
+        "hash": "616d0d45",
+        "encoded": "host=db_host,",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "55": {
+        "chunkId": "8741f5",
+        "hash": "50eac6a7",
+        "encoded": "port=db_port,",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "56": {
+        "chunkId": "8741f5",
+        "hash": "a68f8ad6",
+        "encoded": "table_name=table_name",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "8741f5",
+        "hash": "092cf027",
+        "encoded": ")",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "58": {
+        "chunkId": "8741f5",
+        "hash": "61376e93",
+        "encoded": "logging.info(%22Pipeline%20completed%20successfully%20for%20file:%20%25s%20(Table:%20%25s)%22,%20input_path,%20table_name)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "59": {
+        "chunkId": "8741f5",
+        "hash": "14ae78f6",
+        "encoded": "except%20FileNotFoundError%20as%20e:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "60": {
+        "chunkId": "8741f5",
+        "hash": "bf9b40b6",
+        "encoded": "logging.exception(%22Pipeline%20failed:%20Input%20file%20does%20not%20exist:%20%25s%22,%20input_path)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "61": {
+        "chunkId": "8741f5",
+        "hash": "12a541d8",
+        "encoded": "except%20TableFormatError%20as%20e:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "62": {
+        "chunkId": "8741f5",
+        "hash": "ef8a956e",
+        "encoded": "logging.exception(%22Pipeline%20failed:%20Incorrect%20format%20of%20the%20table%20in%20file:%20%25s%22,%20input_path)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "63": {
+        "chunkId": "8741f5",
+        "hash": "d45dac8a",
+        "encoded": "except%20SimulatedConnectionError%20as%20e:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "64": {
+        "chunkId": "8741f5",
+        "hash": "715e4514",
+        "encoded": "logging.exception(%22Pipeline%20failed:%20Simulated%20connection%20error%20for%20file:%20%25s%22,%20input_path)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "65": {
+        "chunkId": "8741f5",
+        "hash": "0f4d94a5",
+        "encoded": "except%20Exception%20as%20e:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "66": {
+        "chunkId": "8741f5",
+        "hash": "6b8a819a",
+        "encoded": "logging.exception(%22Pipeline%20failed%20for%20file%20%25s:%20%25s%22,%20input_path,%20e)",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "71": {
+        "chunkId": "8741f5",
+        "hash": "809d3075",
+        "encoded": "if%20__name__%20==%20%22__main__%22:",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      },
+      "72": {
+        "chunkId": "8741f5",
+        "hash": "b47e5062",
+        "encoded": "main()",
+        "prevChunkIds": [
+          "8741f5"
+        ]
+      }
+    }
+  }
+}

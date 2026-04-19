@@ -1,0 +1,21 @@
+{
+  "filename": "load.py",
+  "path": "load.py",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "8934edbb": {
+      "value": "Hi, help me to generate a project for data ingestion pipelines using only scripts"
+    },
+    "7dc83e1d": {
+      "value": "Ans what about if instead of using the sqllite a local postgresql database is usde, with a database name called postgres with server localhost and password sapient"
+    },
+    "bac27951": {
+      "value": "Help me add logging and a output logfile, keepgint the ouptput as the postgresql localhost server explained earlier, also indicate that the inpu namefile is the samename of the output table, introduce the next errors:\nInput file does not exist\nIncorrect format of the table\nSimulated conection error"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

@@ -1,0 +1,156 @@
+{
+  "load.py": {
+    "filename": "load.py",
+    "path": "load.py",
+    "version": "1.2",
+    "contextFile": "c72cf547-context.json",
+    "chunks": {
+      "782195": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776616277,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "7dc83e1d"
+        },
+        "hash": "17feaf67",
+        "messageId": "system_0c026140-3c0d-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "34424d": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776116337,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "8934edbb"
+        },
+        "hash": "f40a4924",
+        "messageId": "system_de144d10-3780-11f1-8ab5-37a18efff6fb",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "3158cc": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776616808,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "7dc83e1d"
+        },
+        "hash": "17feaf67",
+        "messageId": "system_0c026140-3c0d-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "e09b30": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776619710,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "bac27951"
+        },
+        "hash": "418fa86b",
+        "messageId": "system_4ea215d0-3c0e-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": false
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "3158cc",
+        "hash": "d55481c4",
+        "encoded": "import%20os",
+        "prevChunkIds": [
+          "3158cc",
+          "782195"
+        ]
+      },
+      "1": {
+        "chunkId": "3158cc",
+        "hash": "93ebed14",
+        "encoded": "import%20logging",
+        "prevChunkIds": [
+          "3158cc",
+          "782195"
+        ]
+      },
+      "64": {
+        "chunkId": "3158cc",
+        "hash": "4a25234f",
+        "encoded": "if%20__name__%20==%20%22__main__%22:",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "3158cc",
+        "hash": "98d00638",
+        "encoded": "import%20json",
+        "prevChunkIds": [
+          "782195"
+        ]
+      },
+      "67": {
+        "chunkId": "3158cc",
+        "hash": "c6acca05",
+        "encoded": "logging.basicConfig(level=logging.INFO)",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "3158cc",
+        "hash": "d71bef63",
+        "encoded": "db_name%20=%20os.environ.get(%22PG_DB_NAME%22,%20%22postgres%22)",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "3158cc",
+        "hash": "cec7c6f4",
+        "encoded": "db_user%20=%20os.environ.get(%22PG_USER%22,%20%22postgres%22)",
+        "prevChunkIds": [
+          "782195"
+        ]
+      },
+      "72": {
+        "chunkId": "3158cc",
+        "hash": "583782eb",
+        "encoded": "db_host%20=%20os.environ.get(%22PG_HOST%22,%20%22localhost%22)",
+        "prevChunkIds": [
+          "3158cc",
+          "782195"
+        ]
+      },
+      "73": {
+        "chunkId": "3158cc",
+        "hash": "29fe4a0f",
+        "encoded": "db_port%20=%20int(os.environ.get(%22PG_PORT%22,%20%225432%22))",
+        "prevChunkIds": [
+          "3158cc",
+          "782195"
+        ]
+      },
+      "76": {
+        "chunkId": "3158cc",
+        "hash": "51fe8067",
+        "encoded": "exit(1)",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "filename": "log_error_agent.py",
+  "path": "log_error_agent.py",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "5e7ee2b0": {
+      "value": "Finally I want to extend the agent to suggest or execute actions to fix those errors, and those action shoul save logs to identify if the error was solved, also i wanto to generate a new PR if the error is fixed"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

@@ -1,0 +1,580 @@
+{
+  "requirements.txt": {
+    "filename": "requirements.txt",
+    "path": "requirements.txt",
+    "version": "1.2",
+    "contextFile": "af2bf99d-context.json",
+    "chunks": {
+      "b00f87": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776621401,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "fa4f00b6"
+        },
+        "hash": "c3d6c30a",
+        "messageId": "system_1cf038f0-3c0e-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "a0942f": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776621401,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "7dc83e1d"
+        },
+        "hash": "418246bd",
+        "messageId": "system_0c026140-3c0d-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "3": {
+        "chunkId": "a0942f",
+        "hash": "1c529dee",
+        "encoded": "import%20os",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "a0942f",
+        "hash": "946ab35a",
+        "encoded": "import%20logging",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "a0942f",
+        "hash": "80e1c7ed",
+        "encoded": "import%20psycopg2",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "a0942f",
+        "hash": "10b50050",
+        "encoded": "from%20psycopg2%20import%20sql",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "a0942f",
+        "hash": "0fa31105",
+        "encoded": "def%20load_to_postgres(rows,%20db_name,%20user,%20password,%20host,%20port=5432,%20table_name=%22ingested_data%22):",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "a0942f",
+        "hash": "2f9413da",
+        "encoded": "%22%22%22Loads%20data%20into%20a%20PostgreSQL%20table.%22%22%22",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "a0942f",
+        "hash": "faf7f767",
+        "encoded": "if%20not%20rows:",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "a0942f",
+        "hash": "e4923680",
+        "encoded": "logging.warning(%22No%20data%20to%20load.%22)",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "a0942f",
+        "hash": "6b416a2e",
+        "encoded": "return",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "a0942f",
+        "hash": "c0fcad74",
+        "encoded": "columns%20=%20list(rows%5B0%5D.keys())",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "a0942f",
+        "hash": "32308ab3",
+        "encoded": "col_defs%20=%20%22,%20%22.join(%5Bf%22%7Bcol%7D%20TEXT%22%20for%20col%20in%20columns%5D)",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "a0942f",
+        "hash": "5e2631d2",
+        "encoded": "placeholders%20=%20%22,%20%22.join(%5Bf%22%25(%7Bcol%7D)s%22%20for%20col%20in%20columns%5D)",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "a0942f",
+        "hash": "92fa2b38",
+        "encoded": "conn%20=%20psycopg2.connect(",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "a0942f",
+        "hash": "86d8443c",
+        "encoded": "dbname=db_name,",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "a0942f",
+        "hash": "6ea23051",
+        "encoded": "user=user,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "a0942f",
+        "hash": "2a526d22",
+        "encoded": "password=password,",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "a0942f",
+        "hash": "69ba5582",
+        "encoded": "host=host,",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "a0942f",
+        "hash": "afdce8a0",
+        "encoded": "port=port",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "a0942f",
+        "hash": "e30ea252",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "a0942f",
+        "hash": "3f61c7d8",
+        "encoded": "cur%20=%20conn.cursor()",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "a0942f",
+        "hash": "a5c80d6b",
+        "encoded": "#%20Create%20table%20if%20not%20exists",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "a0942f",
+        "hash": "3029efe3",
+        "encoded": "cur.execute(",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "a0942f",
+        "hash": "a740e871",
+        "encoded": "sql.SQL(%22CREATE%20TABLE%20IF%20NOT%20EXISTS%20%7B%7D%20(%7B%7D)%22).format(",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "a0942f",
+        "hash": "b64a19f5",
+        "encoded": "sql.Identifier(table_name),",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "a0942f",
+        "hash": "ae1b933a",
+        "encoded": "sql.SQL(col_defs)",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "a0942f",
+        "hash": "c3399f39",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "a0942f",
+        "hash": "47ea41e0",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "a0942f",
+        "hash": "cea4faa2",
+        "encoded": "#%20Insert%20data",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "a0942f",
+        "hash": "a0a48877",
+        "encoded": "insert_query%20=%20sql.SQL(%22INSERT%20INTO%20%7B%7D%20(%7B%7D)%20VALUES%20(%7B%7D)%22).format(",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "a0942f",
+        "hash": "27d46056",
+        "encoded": "sql.Identifier(table_name),",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "a0942f",
+        "hash": "5fe2e7e5",
+        "encoded": "sql.SQL(%22,%20%22).join(map(sql.Identifier,%20columns)),",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "a0942f",
+        "hash": "89ab7f33",
+        "encoded": "sql.SQL(placeholders)",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "a0942f",
+        "hash": "e30cf15e",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "a0942f",
+        "hash": "0845beb2",
+        "encoded": "cur.executemany(insert_query,%20rows)",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "a0942f",
+        "hash": "93326a2f",
+        "encoded": "conn.commit()",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "a0942f",
+        "hash": "9dcf1689",
+        "encoded": "cur.close()",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "a0942f",
+        "hash": "dc904915",
+        "encoded": "conn.close()",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "a0942f",
+        "hash": "bc94c498",
+        "encoded": "logging.info(f%22Loaded%20%7Blen(rows)%7D%20rows%20into%20PostgreSQL%20%7Bdb_name%7D:%7Btable_name%7D%22)",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "a0942f",
+        "hash": "a229f5ce",
+        "encoded": "if%20__name__%20==%20%22__main__%22:",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "a0942f",
+        "hash": "dd77b644",
+        "encoded": "import%20json",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "a0942f",
+        "hash": "2f8496b2",
+        "encoded": "import%20sys",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "a0942f",
+        "hash": "17372da8",
+        "encoded": "logging.basicConfig(level=logging.INFO)",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "a0942f",
+        "hash": "88c2d95f",
+        "encoded": "#%20Use%20environment%20variables%20for%20credentials",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "a0942f",
+        "hash": "3f47f4d1",
+        "encoded": "db_name%20=%20os.environ.get(%22PG_DB_NAME%22,%20%22postgres%22)",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "a0942f",
+        "hash": "a31d5a79",
+        "encoded": "db_user%20=%20os.environ.get(%22PG_USER%22,%20%22postgres%22)",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "a0942f",
+        "hash": "461d5127",
+        "encoded": "db_password%20=%20os.environ.get(%22PG_PASSWORD%22,%20%22Cam1l004*%22)",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "a0942f",
+        "hash": "c2ae84e5",
+        "encoded": "db_host%20=%20os.environ.get(%22PG_HOST%22,%20%22localhost%22)",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "a0942f",
+        "hash": "f2006a9e",
+        "encoded": "db_port%20=%20int(os.environ.get(%22PG_PORT%22,%20%225432%22))",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "a0942f",
+        "hash": "af5f66d7",
+        "encoded": "if%20len(sys.argv)%20%3C%202:",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "a0942f",
+        "hash": "747d88cb",
+        "encoded": "logging.error(%22Usage:%20python%20load.py%20%3Cinput_json%3E%22)",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "a0942f",
+        "hash": "e642c5c4",
+        "encoded": "exit(1)",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "a0942f",
+        "hash": "b1172acb",
+        "encoded": "with%20open(sys.argv%5B1%5D,%20%22r%22,%20encoding=%22utf-8%22)%20as%20f:",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "a0942f",
+        "hash": "ca9b071c",
+        "encoded": "rows%20=%20json.load(f)",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "a0942f",
+        "hash": "7b684ddb",
+        "encoded": "load_to_postgres(rows,%20db_name,%20db_user,%20db_password,%20db_host,%20db_port)",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "b00f87",
+        "hash": "80f939b8",
+        "encoded": "import%20logging",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "b00f87",
+        "hash": "c7c27222",
+        "encoded": "import%20json",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "b00f87",
+        "hash": "3d0a920c",
+        "encoded": "from%20extract%20import%20extract_csv",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "b00f87",
+        "hash": "aaedc80a",
+        "encoded": "from%20transform%20import%20clean_data",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "b00f87",
+        "hash": "2d70b97a",
+        "encoded": "from%20load%20import%20load_to_sqlite",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "b00f87",
+        "hash": "d83ade7e",
+        "encoded": "def%20setup_logging():",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "b00f87",
+        "hash": "ccd6e225",
+        "encoded": "logging.basicConfig(",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "b00f87",
+        "hash": "df186dc4",
+        "encoded": "level=logging.INFO,",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "b00f87",
+        "hash": "5ebaf07c",
+        "encoded": "format=%22%25(asctime)s%20%25(levelname)s%20%25(message)s%22,",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "b00f87",
+        "hash": "4b7eedb0",
+        "encoded": "handlers=%5B",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "b00f87",
+        "hash": "6f630804",
+        "encoded": "logging.FileHandler(%22pipeline.log%22,%20mode=%22a%22,%20encoding=%22utf-8%22),",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "b00f87",
+        "hash": "6be6a493",
+        "encoded": "logging.StreamHandler()",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "b00f87",
+        "hash": "47153f86",
+        "encoded": "%5D",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "b00f87",
+        "hash": "84cc7bee",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "b00f87",
+        "hash": "8d35d271",
+        "encoded": "def%20main():",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "b00f87",
+        "hash": "f6eaea87",
+        "encoded": "setup_logging()",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "b00f87",
+        "hash": "23309f36",
+        "encoded": "input_path%20=%20os.environ.get(%22INGEST_INPUT_PATH%22)",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "b00f87",
+        "hash": "ccef7815",
+        "encoded": "db_path%20=%20os.environ.get(%22INGEST_DB_PATH%22,%20%22ingest.db%22)",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "b00f87",
+        "hash": "bedf85c0",
+        "encoded": "#%20Error%201:%20Input%20file%20does%20not%20exist",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "b00f87",
+        "hash": "e7672353",
+        "encoded": "if%20not%20input_path%20or%20not%20os.path.exists(input_path):",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "b00f87",
+        "hash": "c4f24812",
+        "encoded": "logging.error(%22Input%20file%20does%20not%20exist:%20%25s%22,%20input_path)",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "b00f87",
+        "hash": "6ec50a55",
+        "encoded": "raise%20FileNotFoundError(f%22Input%20file%20does%20not%20exist:%20%7Binput_path%7D%22)",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "b00f87",
+        "hash": "6cb12500",
+        "encoded": "try:",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "b00f87",
+        "hash": "df602e98",
+        "encoded": "#%20Extract",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "b00f87",
+        "hash": "283fe58f",
+        "encoded": "data%20=%20extract_csv(input_path)",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "b00f87",
+        "hash": "a276c403",
+        "encoded": "#%20Transform",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "b00f87",
+        "hash": "fee662d7",
+        "encoded": "cleaned%20=%20clean_data(data)",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "b00f87",
+        "hash": "1567f358",
+        "encoded": "#%20Load",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "b00f87",
+        "hash": "956656e6",
+        "encoded": "load_to_sqlite(cleaned,%20db_path)",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "b00f87",
+        "hash": "318ee44a",
+        "encoded": "logging.info(%22Pipeline%20completed%20successfully.%22)",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "b00f87",
+        "hash": "88adb388",
+        "encoded": "except%20Exception%20as%20e:",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "b00f87",
+        "hash": "33923caf",
+        "encoded": "logging.exception(%22Pipeline%20failed:%20%25s%22,%20e)",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "b00f87",
+        "hash": "16a3917b",
+        "encoded": "raise",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "b00f87",
+        "hash": "5cd94ee2",
+        "encoded": "if%20__name__%20==%20%22__main__%22:",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "b00f87",
+        "hash": "e95e0d76",
+        "encoded": "main()",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

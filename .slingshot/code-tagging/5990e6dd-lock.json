@@ -1,0 +1,28 @@
+{
+  "log_error_agent.py": {
+    "filename": "log_error_agent.py",
+    "path": "log_error_agent.py",
+    "version": "1.2",
+    "contextFile": "5990e6dd-context.json",
+    "chunks": {
+      "11ce6e": {
+        "user": "Camilo Romero",
+        "model": "gpt-4.1",
+        "timestamp": 1776621428,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.3",
+        "source": "chat",
+        "type": "applyChanges",
+        "extraContext": {
+          "promptMessage": "5e7ee2b0"
+        },
+        "hash": "5576725e",
+        "messageId": "system_0be286c0-3c19-11f1-8420-89e3e68dc5f7",
+        "codeBlockId": null,
+        "isActive": false
+      }
+    },
+    "lines": {}
+  }
+}

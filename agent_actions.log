@@ -1,0 +1,22 @@
+2026-04-19 12:57:21,219 INFO Attempting to fix error type: MissingInputFile
+2026-04-19 12:57:21,219 ERROR Failed to create missing input file: [WinError 3] El sistema no puede encontrar la ruta especificada: ''
+2026-04-19 12:57:21,219 ERROR Failed to create missing input file: [WinError 3] El sistema no puede encontrar la ruta especificada: ''
+2026-04-19 12:57:21,220 INFO Error 'MissingInputFile' not resolved.
+2026-04-19 12:57:21,220 INFO Attempting to fix error type: UnknownError
+2026-04-19 12:57:21,220 INFO No automated fix implemented for error type: UnknownError
+2026-04-19 12:57:21,220 INFO Error 'UnknownError' not resolved.
+2026-04-19 12:57:21,221 INFO Attempting to fix error type: PostgresLoadError
+2026-04-19 12:57:21,221 INFO No automated fix implemented for error type: PostgresLoadError
+2026-04-19 12:57:21,221 INFO Error 'PostgresLoadError' not resolved.
+2026-04-19 12:57:21,222 INFO Attempting to fix error type: PipelineError
+2026-04-19 12:57:21,222 INFO No automated fix implemented for error type: PipelineError
+2026-04-19 12:57:21,222 INFO Error 'PipelineError' not resolved.
+2026-04-19 12:58:07,004 INFO Attempting to fix error type: PostgresLoadError
+2026-04-19 12:58:07,004 INFO No automated fix implemented for error type: PostgresLoadError
+2026-04-19 12:58:07,004 INFO Error 'PostgresLoadError' not resolved.
+2026-04-19 12:58:07,005 INFO Attempting to fix error type: UnknownError
+2026-04-19 12:58:07,005 INFO No automated fix implemented for error type: UnknownError
+2026-04-19 12:58:07,005 INFO Error 'UnknownError' not resolved.
+2026-04-19 12:58:07,005 INFO Attempting to fix error type: PipelineError
+2026-04-19 12:58:07,005 INFO No automated fix implemented for error type: PipelineError
+2026-04-19 12:58:07,005 INFO Error 'PipelineError' not resolved.

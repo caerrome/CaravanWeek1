@@ -1,1 +1,3 @@
 psycopg2-binary==2.9.9
+# For agent auto-fix and PR creation
+ghapi==1.0.3

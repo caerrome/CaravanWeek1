@@ -1,0 +1,18 @@
+{
+  "filename": "requirements.txt",
+  "path": "requirements.txt",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "fa4f00b6": {
+      "value": "Help me add logging and a output logfile to introduce the next errors:\n- Input file does not exist\n- Incorrect format of the table\n- Simulated conection error"
+    },
+    "7dc83e1d": {
+      "value": "Ans what about if instead of using the sqllite a local postgresql database is usde, with a database name called postgres with server localhost and password Cam1l004*"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

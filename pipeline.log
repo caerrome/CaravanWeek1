@@ -22,3 +22,204 @@ psycopg2.errors.UndefinedColumn: no existe la columna «Name» en la relación �
 LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
                                       ^
 
+2026-04-19 20:52:02,286 INFO ================================================================================
+2026-04-19 20:52:02,286 INFO Starting ETL Pipeline
+2026-04-19 20:52:02,286 INFO ================================================================================
+2026-04-19 20:52:02,286 INFO Configuration:
+2026-04-19 20:52:02,287 INFO   Input directory: C:\Users\caerr\Desktop\POCs\CaravanW1\input
+2026-04-19 20:52:02,287 INFO   Database: postgres@localhost:5432/postgres
+2026-04-19 20:52:02,287 INFO   Dev mode (auto schema fix): False
+2026-04-19 20:52:02,287 INFO   Max retries: 3
+2026-04-19 20:52:02,287 INFO   Retry backoff: 5 seconds
+2026-04-19 20:52:02,288 INFO Found 1 CSV file(s) to process: ['Customer.csv']
+2026-04-19 20:52:02,288 INFO --------------------------------------------------------------------------------
+2026-04-19 20:52:02,289 INFO Starting extraction for file: C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:52:02,294 INFO Detected delimiter: ',' for file C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:52:02,295 INFO CSV columns detected: ['Name', 'Country', 'Value']
+2026-04-19 20:52:02,295 INFO Extracted 1 rows from C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv (delimiter: ',')
+2026-04-19 20:52:02,295 INFO Starting transformation for 1 rows
+2026-04-19 20:52:02,295 INFO Transformed 1 rows to 1 cleaned rows
+2026-04-19 20:52:02,295 INFO Starting load to PostgreSQL (table: raw.Customer)
+2026-04-19 20:52:02,349 INFO Data columns to load: ['Name', 'Country', 'Value']
+2026-04-19 20:52:02,391 INFO Creating table if not exists: raw.Customer
+2026-04-19 20:52:02,399 INFO Inserting 1 rows into raw.Customer
+2026-04-19 20:52:02,402 ERROR Failed to load data into PostgreSQL: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+Traceback (most recent call last):
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\load_FIXED.py", line 161, in load_to_postgres
+    cur.executemany(insert_query, data_tuples)
+psycopg2.errors.UndefinedColumn: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:52:02,402 ERROR Non-retryable error: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:52:02,403 ERROR ✗ Pipeline failed for file C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:52:02,403 ERROR no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+Traceback (most recent call last):
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 135, in process_file
+    retry_with_backoff(load_func, max_retries=max_retries, initial_backoff=retry_backoff)
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 60, in retry_with_backoff
+    return func(*args, **kwargs)
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 123, in load_func
+    return load_to_postgres(
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\load_FIXED.py", line 161, in load_to_postgres
+    cur.executemany(insert_query, data_tuples)
+psycopg2.errors.UndefinedColumn: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:52:02,404 INFO ================================================================================
+2026-04-19 20:52:02,404 INFO Pipeline Execution Summary
+2026-04-19 20:52:02,404 INFO ================================================================================
+2026-04-19 20:52:02,405 INFO   Customer.csv: ✗ FAILED
+2026-04-19 20:52:02,405 INFO --------------------------------------------------------------------------------
+2026-04-19 20:52:02,405 INFO Total files: 1 | Successful: 0 | Failed: 1
+2026-04-19 20:52:02,405 INFO ================================================================================
+2026-04-19 20:52:02,405 WARNING Pipeline completed with 1 failure(s)
+2026-04-19 20:52:39,776 INFO ================================================================================
+2026-04-19 20:52:39,777 INFO Starting ETL Pipeline
+2026-04-19 20:52:39,777 INFO ================================================================================
+2026-04-19 20:52:39,777 INFO Configuration:
+2026-04-19 20:52:39,777 INFO   Input directory: C:\Users\caerr\Desktop\POCs\CaravanW1\input
+2026-04-19 20:52:39,778 INFO   Database: postgres@localhost:5432/postgres
+2026-04-19 20:52:39,778 INFO   Dev mode (auto schema fix): False
+2026-04-19 20:52:39,778 INFO   Max retries: 3
+2026-04-19 20:52:39,778 INFO   Retry backoff: 5 seconds
+2026-04-19 20:52:39,778 INFO Found 1 CSV file(s) to process: ['Customer.csv']
+2026-04-19 20:52:39,779 INFO --------------------------------------------------------------------------------
+2026-04-19 20:52:39,779 INFO Starting extraction for file: C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:52:39,781 INFO Detected delimiter: ',' for file C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:52:39,781 INFO CSV columns detected: ['Name', 'Country', 'Value']
+2026-04-19 20:52:39,781 INFO Extracted 1 rows from C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv (delimiter: ',')
+2026-04-19 20:52:39,782 INFO Starting transformation for 1 rows
+2026-04-19 20:52:39,782 INFO Transformed 1 rows to 1 cleaned rows
+2026-04-19 20:52:39,782 INFO Starting load to PostgreSQL (table: raw.Customer)
+2026-04-19 20:52:39,782 ERROR Simulated connection error to PostgreSQL at localhost
+2026-04-19 20:52:39,782 WARNING Connection error on attempt 1/4: Simulated connection error to PostgreSQL at localhost. Retrying in 5 seconds...
+2026-04-19 20:52:44,847 INFO Data columns to load: ['Name', 'Country', 'Value']
+2026-04-19 20:52:44,863 WARNING Schema mismatch detected for table raw.Customer. Expected columns: ['Name', 'Country', 'Value'], Actual columns: ['name', 'country', 'value']
+2026-04-19 20:52:44,863 ERROR Schema mismatch for table raw.Customer. Expected: ['Name', 'Country', 'Value'], Actual: ['name', 'country', 'value']. Enable dev_mode to auto-fix or manually drop the table.
+2026-04-19 20:52:44,863 ERROR Non-retryable error: Schema mismatch for table raw.Customer. Expected: ['Name', 'Country', 'Value'], Actual: ['name', 'country', 'value']. Enable dev_mode to auto-fix or manually drop the table.
+2026-04-19 20:52:44,864 ERROR ✗ Pipeline failed: Schema validation error for file: C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:52:44,864 ERROR Schema mismatch for table raw.Customer. Expected: ['Name', 'Country', 'Value'], Actual: ['name', 'country', 'value']. Enable dev_mode to auto-fix or manually drop the table.
+Traceback (most recent call last):
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 135, in process_file
+    retry_with_backoff(load_func, max_retries=max_retries, initial_backoff=retry_backoff)
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 60, in retry_with_backoff
+    return func(*args, **kwargs)
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 123, in load_func
+    return load_to_postgres(
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\load_FIXED.py", line 135, in load_to_postgres
+    raise SchemaValidationError(error_msg)
+load_FIXED.SchemaValidationError: Schema mismatch for table raw.Customer. Expected: ['Name', 'Country', 'Value'], Actual: ['name', 'country', 'value']. Enable dev_mode to auto-fix or manually drop the table.
+2026-04-19 20:52:44,865 INFO ================================================================================
+2026-04-19 20:52:44,865 INFO Pipeline Execution Summary
+2026-04-19 20:52:44,865 INFO ================================================================================
+2026-04-19 20:52:44,865 INFO   Customer.csv: ✗ FAILED
+2026-04-19 20:52:44,866 INFO --------------------------------------------------------------------------------
+2026-04-19 20:52:44,866 INFO Total files: 1 | Successful: 0 | Failed: 1
+2026-04-19 20:52:44,866 INFO ================================================================================
+2026-04-19 20:52:44,866 WARNING Pipeline completed with 1 failure(s)
+2026-04-19 20:53:10,927 INFO ================================================================================
+2026-04-19 20:53:10,928 INFO Starting ETL Pipeline
+2026-04-19 20:53:10,928 INFO ================================================================================
+2026-04-19 20:53:10,928 INFO Configuration:
+2026-04-19 20:53:10,928 INFO   Input directory: C:\Users\caerr\Desktop\POCs\CaravanW1\input
+2026-04-19 20:53:10,928 INFO   Database: postgres@localhost:5432/postgres
+2026-04-19 20:53:10,929 INFO   Dev mode (auto schema fix): False
+2026-04-19 20:53:10,929 INFO   Max retries: 3
+2026-04-19 20:53:10,929 INFO   Retry backoff: 5 seconds
+2026-04-19 20:53:10,929 INFO Found 1 CSV file(s) to process: ['Customer.csv']
+2026-04-19 20:53:10,929 INFO --------------------------------------------------------------------------------
+2026-04-19 20:53:10,930 INFO Starting extraction for file: C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:53:10,931 INFO Detected delimiter: ',' for file C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:53:10,931 INFO CSV columns detected: ['Name', 'Country', 'Value']
+2026-04-19 20:53:10,932 INFO Extracted 1 rows from C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv (delimiter: ',')
+2026-04-19 20:53:10,932 INFO Starting transformation for 1 rows
+2026-04-19 20:53:10,932 INFO Transformed 1 rows to 1 cleaned rows
+2026-04-19 20:53:10,932 INFO Starting load to PostgreSQL (table: raw.Customer)
+2026-04-19 20:53:10,984 INFO Data columns to load: ['Name', 'Country', 'Value']
+2026-04-19 20:53:10,990 INFO Creating table if not exists: raw.Customer
+2026-04-19 20:53:11,016 INFO Inserting 1 rows into raw.Customer
+2026-04-19 20:53:11,017 ERROR Failed to load data into PostgreSQL: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+Traceback (most recent call last):
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\load_FIXED.py", line 161, in load_to_postgres
+    cur.executemany(insert_query, data_tuples)
+psycopg2.errors.UndefinedColumn: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:53:11,018 ERROR Non-retryable error: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:53:11,018 ERROR ✗ Pipeline failed for file C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:53:11,019 ERROR no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+Traceback (most recent call last):
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 135, in process_file
+    retry_with_backoff(load_func, max_retries=max_retries, initial_backoff=retry_backoff)
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 60, in retry_with_backoff
+    return func(*args, **kwargs)
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\pipeline_FIXED.py", line 123, in load_func
+    return load_to_postgres(
+  File "C:\Users\caerr\Desktop\POCs\CaravanW1\load_FIXED.py", line 161, in load_to_postgres
+    cur.executemany(insert_query, data_tuples)
+psycopg2.errors.UndefinedColumn: no existe la columna «Name» en la relación «Customer»
+LINE 1: INSERT INTO "raw"."Customer" ("Name", "Country", "Value") VA...
+                                      ^
+
+2026-04-19 20:53:11,020 INFO ================================================================================
+2026-04-19 20:53:11,020 INFO Pipeline Execution Summary
+2026-04-19 20:53:11,020 INFO ================================================================================
+2026-04-19 20:53:11,020 INFO   Customer.csv: ✗ FAILED
+2026-04-19 20:53:11,020 INFO --------------------------------------------------------------------------------
+2026-04-19 20:53:11,021 INFO Total files: 1 | Successful: 0 | Failed: 1
+2026-04-19 20:53:11,021 INFO ================================================================================
+2026-04-19 20:53:11,021 WARNING Pipeline completed with 1 failure(s)
+2026-04-19 20:53:38,197 INFO ================================================================================
+2026-04-19 20:53:38,198 INFO Starting ETL Pipeline
+2026-04-19 20:53:38,198 INFO ================================================================================
+2026-04-19 20:53:38,198 INFO Configuration:
+2026-04-19 20:53:38,198 INFO   Input directory: C:\Users\caerr\Desktop\POCs\CaravanW1\input
+2026-04-19 20:53:38,199 INFO   Database: postgres@localhost:5432/postgres
+2026-04-19 20:53:38,199 INFO   Dev mode (auto schema fix): False
+2026-04-19 20:53:38,199 INFO   Max retries: 3
+2026-04-19 20:53:38,199 INFO   Retry backoff: 5 seconds
+2026-04-19 20:53:38,199 INFO Found 1 CSV file(s) to process: ['Customer.csv']
+2026-04-19 20:53:38,200 INFO --------------------------------------------------------------------------------
+2026-04-19 20:53:38,200 INFO Starting extraction for file: C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:53:38,202 INFO Detected delimiter: ',' for file C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv
+2026-04-19 20:53:38,202 INFO CSV columns detected: ['name', 'country', 'value']
+2026-04-19 20:53:38,202 INFO Extracted 1 rows from C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv (delimiter: ',')
+2026-04-19 20:53:38,202 INFO Starting transformation for 1 rows
+2026-04-19 20:53:38,202 INFO Transformed 1 rows to 1 cleaned rows
+2026-04-19 20:53:38,202 INFO Starting load to PostgreSQL (table: raw.Customer)
+2026-04-19 20:53:38,251 INFO Data columns to load: ['name', 'country', 'value']
+2026-04-19 20:53:38,264 INFO Creating table if not exists: raw.Customer
+2026-04-19 20:53:38,265 INFO Inserting 1 rows into raw.Customer
+2026-04-19 20:53:38,268 INFO Successfully loaded 1 rows into PostgreSQL postgres:raw.Customer
+2026-04-19 20:53:38,268 INFO ✓ Pipeline completed successfully for file: C:\Users\caerr\Desktop\POCs\CaravanW1\input\Customer.csv (Table: raw.Customer, Rows: 1)
+2026-04-19 20:53:38,269 INFO ================================================================================
+2026-04-19 20:53:38,269 INFO Pipeline Execution Summary
+2026-04-19 20:53:38,269 INFO ================================================================================
+2026-04-19 20:53:38,269 INFO   Customer.csv: ✓ SUCCESS
+2026-04-19 20:53:38,269 INFO --------------------------------------------------------------------------------
+2026-04-19 20:53:38,269 INFO Total files: 1 | Successful: 1 | Failed: 0
+2026-04-19 20:53:38,270 INFO ================================================================================
+2026-04-19 20:53:38,270 INFO Pipeline completed successfully!
